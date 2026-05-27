@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background-image: url("img/Fondo.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+}
+header{
+    width: 100%;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0,0,0,0.6);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: hotpink;
+}
+.hero{
+    background-image: url("img/Fondo.webp");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+     text-align: center;
+
+    background: rgba(0, 0, 0, 0.432);
+
+    backdrop-filter: blur(02px);
+
+    padding: 40px;
+
+    border-radius: 30px;
+    
+}
+
+.overlay h2{
+    font-size: 60px;
+}
+
+.overlay p{
+    font-size: 20px;
+    margin: 10px 0;
+}
+.socials{
+    margin-top: 20px;
+}
+
+.socials a{
+    color: white;
+    font-size: 30px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.socials a:hover{
+    color: rgb(183, 0, 255);
+}
+.hero{
+    background-image: url("im.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blog-container{
+    padding: 120px 40px;
+    text-align: center;
+}
+
+.banner{
+    width: 80%;
+    border-radius: 20px;
+}
+
+article{
+    margin-top: 30px;
+}
+
+article p{
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.creator{
+    margin-top: 40px;
+}
+
+.creator img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.gallery{
+    padding: 120px 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+
+    gap: 25px;
+}
+
+.gallery img{
+    width: 100%;
+
+    border-radius: 20px;
+
+    transition: 0.4s;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.gallery img:hover{
+    transform: scale(1.05);
+
+    filter: brightness(1.1);
+}
+
+.videos{
+    padding: 120px 20px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.videos iframe{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+    border: none;
+}
+
+.center{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.video-card iframe{
+    width: 450px;
+    height: 350px;
+}
+.side-products{
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    z-index: 999;
+}
+
+.left-side{
+    left: 20px;
+}
+
+.right-side{
+    right: 20px;
+}
+
+.side-products img{
+    
+    width: 150px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 50px;
+
+    border: 2px solid rgb(255, 255, 255);
+
+    animation: rotateProduct 9s infinite alternate;
+
+    transition: 0.1s;
+}
+
+.side-products img:hover{
+    transform: scale(1.9);
+}
+
+@keyframes rotateProduct{
+
+    0%{
+        transform: rotate(-5deg);
+    }
+
+    100%{
+        transform: rotate(9deg);
+    }
+
+}
+.videos{
+
+    padding: 140px 40px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+.video-box{
+
+    background: rgba(0,0,0,0.55);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 25px;
+
+    padding: 20px;
+
+    transition: 0.4s;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+.video-box:hover{
+
+    transform: translateY(-10px) scale(1.03);
+
+    box-shadow: 0 0 30px rgba(255,255,255,0.15);
+}
+.custom-video{
+
+    width: 350px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+.video-box h3{
+
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+.background-video{
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+}
+body::after{
+
+    content: "";
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0);
+
+    z-index: -1;
+}
+.background-gif{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.videos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.video-box{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.video-box:hover{
+    transform: translateY(-8px);
+}
+
+.video-cover{
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.video-cover:hover{
+    opacity: 0.8;
+}
+
+.video-box h3{
+    margin-top: 15px;
+     color: rgb(255, 251, 6);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width: 14px;
+}
+
+::-webkit-scrollbar-track{
+    background: rgba(0,0,0,0.7);
+}
+
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(
+        180deg,
+        hotpink,
+        rgb(183, 0, 255),
+        rgb(255, 251, 6)
+    );
+
+    border-radius: 20px;
+
+    border: 2px solid rgba(255,255,255,0.2);
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: linear-gradient(
+        180deg,
+        rgb(255, 0, 140),
+        rgb(132, 0, 255),
+        rgb(255, 230, 0)
+    );
+}
+
+/* Firefox */
+
+html{
+    scrollbar-color: hotpink rgba(0,0,0,0.7);
+    scrollbar-width: thin;
+}
+
