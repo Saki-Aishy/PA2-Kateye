@@ -357,9 +357,7 @@ body::after{
     font-size: 1.2rem;
     font-weight: 600;
 }
-/* =========================
-   CUSTOM SCROLLBAR
-========================= */
+
 
 ::-webkit-scrollbar{
     width: 14px;
@@ -391,7 +389,7 @@ body::after{
     );
 }
 
-/* Firefox */
+
 
 html{
     scrollbar-color: hotpink rgba(0,0,0,0.7);
